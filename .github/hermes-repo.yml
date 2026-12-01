@@ -1,5 +1,10 @@
 # Hermes Fleet Configuration
 type: ha-integration
+
+ha_integration:
+  domain: boulderwelt
+  categories:
+    - health_wellbeing
 profile: full
 openhands:
   enabled: true

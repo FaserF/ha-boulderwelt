@@ -1,10 +1,12 @@
 # Boulderwelt Home Assistant Integration 🧗‍♂️
 
+<!-- ha-marketplace:exclude-start -->
 [![GitHub Release](https://img.shields.io/github/release/FaserF/ha-boulderwelt.svg?style=flat-square)](https://github.com/FaserF/ha-boulderwelt/releases)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-boulderwelt/latest/boulderwelt.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-boulderwelt/releases)
 [![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/FaserF/ha-boulderwelt/ci.yml?branch=main&style=flat-square)](https://github.com/FaserF/ha-boulderwelt/actions)
 [![hacs_badge](https://img.shields.io/badge/HACS-Default-41BDF5.svg?style=flat-square)](https://github.com/hacs/integration)
 [![GitHub Sponsors](https://img.shields.io/badge/sponsor-GitHub-pink.svg?style=flat-square)](https://github.com/sponsors/FaserF)
+<!-- ha-marketplace:exclude-end -->
 
 Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly in Home Assistant. Plan your next session when it's less crowded!
 
@@ -58,11 +60,12 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation 🛠️
 
-### 1. Using HACS (Recommended)
+### 1. Using Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open **HACS** in your Home Assistant instance.
+1. Open **Home Assistant Marketplace (fka HACS)** in your Home Assistant instance.
 2. Click on **Integrations**.
 3. Search for **"Boulderwelt"**.
 4. Click **Download** and restart Home Assistant.
@@ -74,6 +77,7 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration ⚙️
 

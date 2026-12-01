@@ -1,6 +1,9 @@
 {
   "domain": "boulderwelt",
   "name": "Boulderwelt",
+  "categories": [
+    "health_wellbeing"
+  ],
   "codeowners": [
     "@faserf"
   ],
