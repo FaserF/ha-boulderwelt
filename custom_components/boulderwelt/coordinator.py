@@ -70,7 +70,9 @@ class BoulderweltDataUpdateCoordinator(DataUpdateCoordinator):
                             )
                             raise UpdateFailed(f"Invalid JSON response: {err}") from err
 
-                        _LOGGER.debug("Received data for %s: %s", self.boulder_hall, data)
+                        _LOGGER.debug(
+                            "Received data for %s: %s", self.boulder_hall, data
+                        )
 
                         if data.get("success") is True and "level" in data:
                             return data
