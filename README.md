@@ -36,8 +36,8 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 | **Home Assistant Green & Offizielle Smart-Home-Hardware** | Empfohlene Hardware-Basis für lokale Home Assistant Integrationen | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-hardware) |
 | **Home Assistant Connect ZBT-1 (Zigbee / Thread)** | Lokales Zigbee2MQTT, ZHA & Matter-over-Thread Funknetz | [Offizielle Geräte-Seite →](https://fabiseitz.de/go/ha-zigbee) |
 
-
 ---
+
 ## Features ✨
 
 - **Live Occupancy**: Real-time percentage of hall utilization.
@@ -60,11 +60,12 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
 ## Installation 🛠️
 
-### 1. Using HACS (Recommended)
+### 1. Using Home Assistant Marketplace (fka HACS) (Recommended)
 
-1. Open **HACS** in your Home Assistant instance.
+1. Open **Home Assistant Marketplace (fka HACS)** in your Home Assistant instance.
 2. Click on **Integrations**.
 3. Search for **"Boulderwelt"**.
 4. Click **Download** and restart Home Assistant.
@@ -76,6 +77,7 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 3. Restart Home Assistant.
 
 ---
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration ⚙️
 
