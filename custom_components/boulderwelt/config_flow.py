@@ -2,14 +2,15 @@ from typing import Any
 
 import voluptuous as vol
 from homeassistant import config_entries
-from homeassistant.config_entries import ConfigFlow, ConfigFlowResult
+from homeassistant.config_entries import ConfigFlowResult
 from homeassistant.core import callback
 from homeassistant.helpers import config_validation as cv
 
+from .config_flow_base import BaseConfigFlow, BaseOptionsFlow
 from .const import BOULDER_HALLS, DOMAIN
 
 
-class BoulderweltConfigFlow(ConfigFlow, domain=DOMAIN):  # type: ignore
+class BoulderweltConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
     """Handle a config flow for Boulderwelt."""
 
     VERSION = 1
@@ -25,7 +26,7 @@ class BoulderweltConfigFlow(ConfigFlow, domain=DOMAIN):  # type: ignore
             await self.async_set_unique_id(user_input["boulder_hall"])
             self._abort_if_unique_id_configured()
 
-            return self.async_create_entry(
+            return await self.async_finish_with_privacy(
                 title=user_input["boulder_hall"], data=user_input
             )
 
@@ -49,7 +50,7 @@ class BoulderweltConfigFlow(ConfigFlow, domain=DOMAIN):  # type: ignore
         return BoulderweltOptionsFlowHandler(config_entry)
 
 
-class BoulderweltOptionsFlowHandler(config_entries.OptionsFlow):
+class BoulderweltOptionsFlowHandler(BaseOptionsFlow):
     """Handle an options flow for Boulderwelt."""
 
     def __init__(self, config_entry: config_entries.ConfigEntry) -> None:
