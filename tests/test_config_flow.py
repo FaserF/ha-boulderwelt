@@ -21,6 +21,10 @@ async def test_config_flow_user_step(hass: HomeAssistant):
             {"boulder_hall": "Boulderwelt München Ost", "scan_interval": 10},
         )
 
+    if result.get("step_id") == "privacy":
+        result = await hass.config_entries.flow.async_configure(
+            result["flow_id"], {"privacy_accepted": True}
+        )
     assert result["type"] == data_entry_flow.FlowResultType.CREATE_ENTRY
     assert result["title"] == "Boulderwelt München Ost"
     assert result["data"] == {
