@@ -1,111 +1,83 @@
-﻿name: Bug Report
-description: Report a bug or unexpected behavior in the Boulderwelt integration
-title: '[Bug]: '
-labels: ['bug', 'triage']
-assignees:
-  - FaserF
+name: 🐛 Bug Report
+description: Create a report to help improve this project.
+title: "[Bug]: "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
       value: |
-        ## Before You Submit
-        - 🔍 Search [existing issues](https://github.com/FaserF/ha-boulderwelt/issues) to avoid duplicates.
-        - 📖 Check the [documentation](https://github.com/FaserF/ha-boulderwelt/blob/master/README.md).
-        - 🏠 View the integration: [![Open your Home Assistant instance and show the integration.](https://my.home-assistant.io/badges/integration.svg)](https://my.home-assistant.io/redirect/integration/?domain=boulderwelt)
+        Thanks for opening an issue! Automated triage and diagnostics are provided by [faserf-hermes-agent[bot]](https://github.com/apps/faserf-hermes-agent).
 
   - type: input
-    id: integration_version
+    id: version
     attributes:
-      label: Integration Version
-      description: Which version of the Boulderwelt integration are you using?
-      placeholder: e.g. v1.1.3-dev0
+      label: Version / Release
+      description: Which version of this repository/component are you using? (e.g. v1.2.0, latest commit)
+      placeholder: "e.g. 1.2.0"
     validations:
       required: true
 
   - type: input
-    id: ha_version
+    id: env_version
     attributes:
-      label: Home Assistant Version
-      description: |
-        Which version of Home Assistant are you running?
-        [![Open your Home Assistant instance and show your Home Assistant information.](https://my.home-assistant.io/badges/info.svg)](https://my.home-assistant.io/redirect/info/)
-      placeholder: e.g. 2026.10.1
+      label: Environment Version (Home Assistant / Python / OS)
+      description: Applicable runtime environment details (e.g. Home Assistant 2026.11.2, Python 3.14, Ubuntu 24.04).
+      placeholder: "e.g. Home Assistant 2026.11.2"
     validations:
-      required: true
+      required: false
 
-  - type: dropdown
-    id: ha_installation_type
+  - type: checkboxes
+    id: pre_release
     attributes:
-      label: Home Assistant Installation Type
-      description: How is Home Assistant installed?
+      label: Release Channel
       options:
-        - Home Assistant OS
-        - Home Assistant Container
-        - Home Assistant Supervised
-        - Home Assistant Core
-    validations:
-      required: true
+        - label: I am using a Beta or Pre-release version
+          required: false
 
-  - type: dropdown
-    id: gym_location
+  - type: textarea
+    id: description
     attributes:
-      label: Gym Location
-      description: Which Boulderwelt gym location is affected?
-      options:
-        - München-Ost
-        - München-West
-        - München-Süd
-        - Frankfurt
-        - Other
+      label: Describe the bug
+      description: A clear and concise description of what went wrong.
     validations:
       required: true
 
   - type: textarea
-    id: bug_description
-    attributes:
-      label: Describe the Bug
-      description: A clear and concise description of what the bug is.
-      placeholder: Tell us what happened...
-    validations:
-      required: true
-
-  - type: textarea
-    id: steps_to_reproduce
+    id: reproduction
     attributes:
       label: Steps to Reproduce
       description: Steps to reproduce the behavior.
       placeholder: |
         1. Go to '...'
-        2. Click on '...'
-        3. See error
+        2. Click on '....'
+        3. Scroll down to '....'
+        4. See error
     validations:
       required: true
 
   - type: textarea
-    id: expected_behavior
+    id: expected
     attributes:
       label: Expected Behavior
-      description: A clear and concise description of what you expected to happen.
-      placeholder: What did you expect to happen?
+      description: What did you expect to happen instead?
     validations:
       required: true
-
-  - type: textarea
-    id: diagnostics
-    attributes:
-      label: Diagnostic Information
-      description: |
-        Paste diagnostic information here (optional but helpful). Download from:
-        [![Open your Home Assistant instance and show the integration diagnostics.](https://my.home-assistant.io/badges/diagnostics.svg)](https://my.home-assistant.io/redirect/diagnostics/)
-      render: yaml
-    validations:
-      required: false
 
   - type: textarea
     id: logs
     attributes:
-      label: Relevant Log Output
-      description: Paste any relevant log output here. Enable debug logging for the integration if possible.
+      label: Diagnostic Logs & Tracebacks
+      description: Paste relevant debug logs or stack traces here (enclosed in code blocks).
       render: shell
     validations:
       required: false
+
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: I have checked existing issues and documentation for duplicates.
+          required: true
+        - label: I understand this project is maintained in free time by @FaserF with assistance from Hermes Fleet AI.
+          required: true
