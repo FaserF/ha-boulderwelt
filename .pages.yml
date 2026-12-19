@@ -1,0 +1,8 @@
+type: ha-integration
+site:
+  title: Boulderwelt
+features:
+  search: true
+  edit_link: true
+  last_updated: true
+  github_alerts: true

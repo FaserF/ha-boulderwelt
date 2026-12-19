@@ -11,7 +11,7 @@
   "connectivity": [
     "cloud"
   ],
-  "documentation": "https://github.com/faserf/ha-boulderwelt#readme",
+  "documentation": "https://faserf.github.io/ha-boulderwelt/",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/faserf/ha-boulderwelt/issues",
   "quality_scale": "platinum",
