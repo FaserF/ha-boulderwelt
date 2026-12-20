@@ -45,20 +45,6 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 
 ---
 
-## ❤️ Support This Project
-
-> I maintain this integration in my **free time alongside my regular job** — bug hunting, new features, and testing on real hardware. Test devices cost money, and every donation helps me stay independent and free up more time for open-source work.
->
-> Donations are completely voluntary — but the more support I receive, the less I depend on other income sources and the more time I can realistically invest into these GitHub projects. 💪
-
-<div align="center">
-
-[![GitHub Sponsors](https://img.shields.io/badge/Sponsor%20on-GitHub-%23EA4AAA?style=for-the-badge&logo=github-sponsors&logoColor=white)](https://github.com/sponsors/FaserF)&nbsp;&nbsp;
-
-</div>
-
----
-
 ## 🔌 Recommended Hardware & Ecosystem Links
 
 | Device / Service | Integration Use Case | Link |
@@ -91,24 +77,6 @@ Monitor the real-time occupancy of your favorite **Boulderwelt** hall directly i
 ---
 
 <!-- ha-marketplace:exclude-start -->
-## Installation 🛠️
-
-### 1. Using Home Assistant Marketplace (fka HACS) (Recommended)
-
-1. Open **Home Assistant Marketplace (fka HACS)** in your Home Assistant instance.
-2. Click on **Integrations**.
-3. Search for **"Boulderwelt"**.
-4. Click **Download** and restart Home Assistant.
-
-### 2. Manual Installation
-
-1. Download the `boulderwelt.zip` from the latest [release](https://github.com/FaserF/ha-boulderwelt/releases/latest).
-2. Extract the archive and copy the `custom_components/boulderwelt` directory into your Home Assistant's `custom_components` folder.
-3. Restart Home Assistant.
-
----
-<!-- ha-marketplace:exclude-end -->
-
 ## Configuration ⚙️
 
 1. Navigate to **Settings** -> **Devices & Services**.
@@ -158,10 +126,6 @@ sensor:
 
 ---
 
-## Contributing 🤝
-
-Contributions are welcome! If you find a bug or have a feature request, please open an [issue](https://github.com/FaserF/ha-boulderwelt/issues).
-
 ## Credits
 
 - Data provided by [boulderwelt.de](https://www.boulderwelt.de/)
@@ -200,7 +164,7 @@ Contributions are welcome! If you find a bug or have a feature request, please o
 
 </div>
 
-More sponsorship options: [https://fabiseitz.de/sponsor.html](https://fabiseitz.de/sponsor.html)
+More sponsorship options: [https://github.com/sponsors/FaserF](https://github.com/sponsors/FaserF)
 <!-- readme:support-end -->
 
 <!-- readme:footer-start -->
