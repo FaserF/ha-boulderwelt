@@ -1,4 +1,5 @@
 import logging
+from typing import Any
 
 from homeassistant.components.binary_sensor import (
     BinarySensorDeviceClass,
@@ -11,7 +12,7 @@ from .const import ATTRIBUTION, DOMAIN
 _LOGGER = logging.getLogger(__name__)
 
 
-async def async_setup_entry(hass, entry, async_add_entities):
+async def async_setup_entry(hass: Any, entry: Any, async_add_entities: Any) -> None:
     """Set up Boulderwelt binary sensor based on a config entry."""
     coordinator = hass.data[DOMAIN][entry.entry_id]
     boulder_hall = entry.data["boulder_hall"]
@@ -30,7 +31,7 @@ class BoulderweltHighOccupancySensor(CoordinatorEntity, BinarySensorEntity):
     _attr_device_class = BinarySensorDeviceClass.OCCUPANCY
     _attr_entity_registry_enabled_default = False
 
-    def __init__(self, coordinator, name, entry_id):
+    def __init__(self, coordinator: Any, name: Any, entry_id: Any) -> None:
         """Initialize the sensor."""
         super().__init__(coordinator)
         self._name = name
@@ -47,7 +48,7 @@ class BoulderweltHighOccupancySensor(CoordinatorEntity, BinarySensorEntity):
         )
 
     @property
-    def is_on(self):
+    def is_on(self) -> Any:
         """Return true if the hall is highly occupied."""
         if self.coordinator.data is None:
             return None
@@ -57,6 +58,6 @@ class BoulderweltHighOccupancySensor(CoordinatorEntity, BinarySensorEntity):
         return level >= 75
 
     @property
-    def extra_state_attributes(self):
+    def extra_state_attributes(self) -> Any:
         """Return the state attributes."""
         return {"attribution": ATTRIBUTION, "hall_name": self._name, "threshold": 75}

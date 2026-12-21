@@ -1,4 +1,5 @@
 import logging
+from typing import Any
 
 from homeassistant.components.sensor import SensorEntity, SensorStateClass
 from homeassistant.const import PERCENTAGE
@@ -9,7 +10,7 @@ from .const import ATTRIBUTION, DOMAIN
 _LOGGER = logging.getLogger(__name__)
 
 
-async def async_setup_entry(hass, entry, async_add_entities):
+async def async_setup_entry(hass: Any, entry: Any, async_add_entities: Any) -> None:
     """Set up Boulderwelt sensor based on a config entry."""
     coordinator = hass.data[DOMAIN][entry.entry_id]
     boulder_hall = entry.data["boulder_hall"]
@@ -28,7 +29,7 @@ class BoulderweltSensor(CoordinatorEntity, SensorEntity):
     _attr_state_class = SensorStateClass.MEASUREMENT
     _attr_icon = "mdi:carabiner"
 
-    def __init__(self, coordinator, name, entry_id):
+    def __init__(self, coordinator: Any, name: Any, entry_id: Any) -> None:
         """Initialize the sensor."""
         super().__init__(coordinator)
         self._name = name
@@ -49,7 +50,7 @@ class BoulderweltSensor(CoordinatorEntity, SensorEntity):
         )
 
     @property
-    def native_value(self):
+    def native_value(self) -> Any:
         """Return the state of the sensor."""
         if self.coordinator.data is None:
             return None

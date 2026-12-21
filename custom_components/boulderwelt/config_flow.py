@@ -45,7 +45,7 @@ class BoulderweltConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
 
     @staticmethod
     @callback
-    def async_get_options_flow(config_entry):
+    def async_get_options_flow(config_entry: Any) -> Any:
         """Get the options flow for this handler."""
         return BoulderweltOptionsFlowHandler(config_entry)
 
@@ -58,7 +58,7 @@ class BoulderweltOptionsFlowHandler(BaseOptionsFlow):
         super().__init__()
         self._config_entry = config_entry
 
-    async def async_step_init(self, user_input=None):
+    async def async_step_init(self, user_input: Any = None) -> Any:
         """Manage the options."""
         if user_input is not None:
             return self.async_create_entry(title="", data=user_input)

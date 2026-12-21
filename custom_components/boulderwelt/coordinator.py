@@ -1,5 +1,6 @@
 import logging
 from datetime import timedelta
+from typing import Any
 
 from homeassistant.helpers import aiohttp_client
 from homeassistant.helpers.update_coordinator import (
@@ -16,7 +17,7 @@ _LOGGER = logging.getLogger(__name__)
 class BoulderweltDataUpdateCoordinator(DataUpdateCoordinator):
     """Class to manage fetching Boulderwelt data."""
 
-    def __init__(self, hass, boulder_hall, scan_interval):
+    def __init__(self, hass: Any, boulder_hall: Any, scan_interval: Any) -> None:
         """Initialize."""
         self.boulder_hall = boulder_hall
         self.url = BOULDER_HALL_URLS[boulder_hall]
@@ -28,7 +29,7 @@ class BoulderweltDataUpdateCoordinator(DataUpdateCoordinator):
             update_interval=timedelta(minutes=scan_interval),
         )
 
-    async def _async_update_data(self):
+    async def _async_update_data(self) -> Any:
         """Fetch data from API."""
         current_time = dt_util.now().time()
 
