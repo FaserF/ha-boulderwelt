@@ -16,6 +16,10 @@
         "data": {
           "privacy_accepted": "Ich habe die Datenverarbeitung verstanden und akzeptiere sie"
         }
+      },
+      "reconfigure": {
+        "title": "Neu konfigurieren",
+        "description": "Integrationseinstellungen aktualisieren."
       }
     },
     "abort": {
