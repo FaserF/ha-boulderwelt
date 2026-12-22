@@ -16,6 +16,10 @@
         "data": {
           "privacy_accepted": "I understand and accept this data processing"
         }
+      },
+      "reconfigure": {
+        "title": "Reconfigure",
+        "description": "Update integration settings."
       }
     },
     "abort": {
