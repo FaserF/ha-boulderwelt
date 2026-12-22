@@ -75,8 +75,12 @@ class BoulderweltConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
         return self.async_show_start_screen(
             vol.Schema(
                 {
-                    vol.Required("boulder_hall", default=nearest): build_select_selector(options),
-                    vol.Optional("scan_interval", default=5): build_number_selector(1, 60, step=1, unit="min"),
+                    vol.Required(
+                        "boulder_hall", default=nearest
+                    ): build_select_selector(options),
+                    vol.Optional("scan_interval", default=5): build_number_selector(
+                        1, 60, step=1, unit="min"
+                    ),
                 }
             ),
             errors=errors,
@@ -88,14 +92,20 @@ class BoulderweltConfigFlow(BaseConfigFlow, domain=DOMAIN):  # type: ignore
         """Reconfigure selected boulder hall or polling interval."""
         entry = self._get_reconfigure_entry()
         if user_input is not None:
-            return await self.async_reconfigure_entry(user_input, title=user_input["boulder_hall"])
+            return await self.async_reconfigure_entry(
+                user_input, title=user_input["boulder_hall"]
+            )
         options, nearest = _hall_options(self.hass)
         return self.async_show_form(
             step_id="reconfigure",
             data_schema=vol.Schema(
                 {
-                    vol.Required("boulder_hall", default=entry.data.get("boulder_hall", nearest)): build_select_selector(options),
-                    vol.Optional("scan_interval", default=int(entry.data.get("scan_interval", 5))): build_number_selector(1, 60, step=1, unit="min"),
+                    vol.Required(
+                        "boulder_hall", default=entry.data.get("boulder_hall", nearest)
+                    ): build_select_selector(options),
+                    vol.Optional(
+                        "scan_interval", default=int(entry.data.get("scan_interval", 5))
+                    ): build_number_selector(1, 60, step=1, unit="min"),
                 }
             ),
         )
