@@ -44,7 +44,7 @@ Fetch Boulderwelt full utilization for Homeassistant (`v1.1.4-dev0`)
 - **Type:** `ha-integration`
 - **Repository:** `https://github.com/FaserF/ha-boulderwelt`
 - **HA Domain:** `boulderwelt` (`cloud_polling`)
-- **Detected CLI Flags:** 18 option(s)
+- **Detected CLI Flags:** 3 option(s)
 
 ## 📋 Prerequisites
 
@@ -64,6 +64,8 @@ Fetch Boulderwelt full utilization for Homeassistant (`v1.1.4-dev0`)
 | `boulder_hall` | `config:user` | `string/auto` | Boulder Hall |
 | `scan_interval` | `config:user, options:init` | `string/auto` | Update Interval (minutes) |
 | `privacy_accepted` | `config:privacy` | `string/auto` | I understand and accept this data processing |
+| `sentinel_issues_opt_in` | `config:privacy` | `string/auto` | Optional: Share redacted error & diagnostic reports via HA Sentinel |
+| `sentinel_analytics_opt_in` | `config:privacy` | `string/auto` | Optional: Share anonymous usage counters via HA Sentinel |
 
 ## 🔗 Automatic FaserF Ecosystem Connectors
 
