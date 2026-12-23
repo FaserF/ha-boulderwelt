@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "domain": "boulderwelt",
+  "integration_name": "Boulderwelt",
+  "panel": {
+    "element": "boulderwelt-panel",
+    "entry": "custom_components/boulderwelt/static/panel/boulderwelt-panel.js",
+    "title": "Boulderwelt"
+  },
+  "config_entries": [
+    {
+      "entry_id": "boulderwelt_demo_entry",
+      "domain": "boulderwelt",
+      "title": "Boulderwelt (Demo)",
+      "state": "loaded",
+      "supports_options": true
+    }
+  ],
+  "devices": [
+    {
+      "id": "boulderwelt_demo_device",
+      "name": "Boulderwelt Hub",
+      "manufacturer": "FaserF",
+      "model": "Boulderwelt",
+      "sw_version": "1.0.0",
+      "identifiers": [["boulderwelt", "demo"]]
+    }
+  ],
+  "entities": [
+    {
+      "entity_id": "sensor.boulderwelt_status",
+      "platform": "boulderwelt",
+      "device_id": "boulderwelt_demo_device",
+      "config_entry_id": "boulderwelt_demo_entry",
+      "name": "Status",
+      "original_name": "Status",
+      "disabled_by": null
+    },
+    {
+      "entity_id": "switch.boulderwelt_enabled",
+      "platform": "boulderwelt",
+      "device_id": "boulderwelt_demo_device",
+      "config_entry_id": "boulderwelt_demo_entry",
+      "name": "Enabled",
+      "original_name": "Enabled",
+      "disabled_by": null
+    }
+  ],
+  "states": {
+    "sensor.boulderwelt_status": {
+      "entity_id": "sensor.boulderwelt_status",
+      "state": "Connected",
+      "attributes": { "friendly_name": "Status" },
+      "last_changed": "2026-12-21T10:00:00+00:00",
+      "last_updated": "2026-12-21T10:00:00+00:00"
+    },
+    "switch.boulderwelt_enabled": {
+      "entity_id": "switch.boulderwelt_enabled",
+      "state": "on",
+      "attributes": { "friendly_name": "Enabled" },
+      "last_changed": "2026-12-21T10:00:00+00:00",
+      "last_updated": "2026-12-21T10:00:00+00:00"
+    }
+  },
+  "options_flow": {
+    "flow_id": "boulderwelt_demo_flow",
+    "type": "form",
+    "step_id": "init",
+    "data_schema": [
+      { "name": "scan_interval", "type": "integer", "default": 30, "description": { "suggested_value": 30 } }
+    ]
+  },
+  "translations": {},
+  "ws_responses": {},
+  "scenarios": {
+    "default": { "label": "Normal Operation", "states": {} },
+    "attention": {
+      "label": "Warning State",
+      "states": {
+        "sensor.boulderwelt_status": { "state": "Degraded", "attributes": { "friendly_name": "Status" } }
+      }
+    }
+  }
+}
