@@ -5,6 +5,13 @@ from homeassistant.core import HomeAssistant
 
 from custom_components.boulderwelt.const import DOMAIN
 
+import pytest
+
+
+@pytest.fixture
+def expected_lingering_timers() -> bool:
+    return True
+
 
 async def test_config_flow_user_step(hass: HomeAssistant):
     """Test the user step of the config flow."""
