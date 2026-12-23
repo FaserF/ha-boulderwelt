@@ -9,12 +9,8 @@ import voluptuous as vol
 from homeassistant.config_entries import ConfigFlowResult
 from homeassistant.core import callback
 
-from .config_flow_base import (
-    BaseConfigFlow,
-    BaseOptionsFlow,
-    build_number_selector,
-    build_select_selector,
-)
+from .config_flow_base import BaseConfigFlow, BaseOptionsFlow
+from .config_flow_selectors import build_number_selector, build_select_selector
 from .const import BOULDER_HALLS, DOMAIN
 
 _HALL_COORDS: dict[str, tuple[float, float]] = {
