@@ -330,7 +330,7 @@ var re = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "architecture-overview",
 			title: "🏗️ Architecture Overview",
-			html: "<p>Fetch Boulderwelt full utilization for Homeassistant (<code>v1.1.4-dev0</code>)</p>\n<ul>\n<li><strong>Type:</strong> <code>ha-integration</code></li>\n<li><strong>Repository:</strong> <code>https://github.com/FaserF/ha-boulderwelt</code></li>\n<li><strong>HA Domain:</strong> <code>boulderwelt</code> (<code>cloud_polling</code>)</li>\n<li><strong>Detected CLI Flags:</strong> 18 option(s)</li>\n</ul>"
+			html: "<p>Fetch Boulderwelt full utilization for Homeassistant (<code>v1.1.4-dev0</code>)</p>\n<ul>\n<li><strong>Type:</strong> <code>ha-integration</code></li>\n<li><strong>Repository:</strong> <code>https://github.com/FaserF/ha-boulderwelt</code></li>\n<li><strong>HA Domain:</strong> <code>boulderwelt</code> (<code>cloud_polling</code>)</li>\n<li><strong>Detected CLI Flags:</strong> 3 option(s)</li>\n</ul>"
 		},
 		{
 			id: "prerequisites",
@@ -345,7 +345,7 @@ var re = (e, t, n) => (n.configurable = !0, n.enumerable = !0, Reflect.decorate 
 		{
 			id: "configuration",
 			title: "⚙️ Configuration",
-			html: "<p>| Key | Scope | Type | Description |</p>\n<p>| :--- | :--- | :--- | :--- |</p>\n<p>| <code>boulder_hall</code> | <code>config:user</code> | <code>string/auto</code> | Boulder Hall |</p>\n<p>| <code>scan_interval</code> | <code>config:user, options:init</code> | <code>string/auto</code> | Update Interval (minutes) |</p>\n<p>| <code>privacy_accepted</code> | <code>config:privacy</code> | <code>string/auto</code> | I understand and accept this data processing |</p>"
+			html: "<p>| Key | Scope | Type | Description |</p>\n<p>| :--- | :--- | :--- | :--- |</p>\n<p>| <code>boulder_hall</code> | <code>config:user</code> | <code>string/auto</code> | Boulder Hall |</p>\n<p>| <code>scan_interval</code> | <code>config:user, options:init</code> | <code>string/auto</code> | Update Interval (minutes) |</p>\n<p>| <code>privacy_accepted</code> | <code>config:privacy</code> | <code>string/auto</code> | I understand and accept this data processing |</p>\n<p>| <code>sentinel_issues_opt_in</code> | <code>config:privacy</code> | <code>string/auto</code> | Optional: Share redacted error &amp; diagnostic reports via HA Sentinel |</p>\n<p>| <code>sentinel_analytics_opt_in</code> | <code>config:privacy</code> | <code>string/auto</code> | Optional: Share anonymous usage counters via HA Sentinel |</p>"
 		},
 		{
 			id: "automatic-faserf-ecosystem-connectors",
@@ -533,7 +533,7 @@ function at(e = globalThis.document?.documentElement ?? null) {
 			};
 		}
 	}
-	let i = et(e?.getAttribute("data-faserf-theme"));
+	let i = et(e?.getAttribute("data-theme"));
 	if (i) {
 		let e = !!i.oled;
 		return E(ae, i.theme), E(oe, e ? "1" : "0"), {
@@ -1488,7 +1488,7 @@ var ao, oo = function(e, t, n, r) {
             <button
               type="button"
               role="radio"
-              data-faserf-theme-option=${e.id}
+              data-theme-option=${e.id}
               aria-checked=${String(this.theme === e.id)}
               @click=${() => this._selectTheme(e.id)}
             >
@@ -6357,7 +6357,7 @@ var ip = class {
   }
 
   :host([data-faserf-theme="light"]),
-  :host([data-faserf-theme="light"]) {
+  :host([data-faserf-theme="minimal"]) {
     color-scheme: light;
     --primary-background-color: var(--faserf-bg, oklch(0.975 0.006 250));
     --ha-panel-background: var(--faserf-bg, oklch(0.975 0.006 250));
@@ -6369,7 +6369,7 @@ var ip = class {
   }
 
   :host([data-faserf-theme="dark"]),
-  :host([data-faserf-theme="dark"]) {
+  :host([data-faserf-theme="glass"]) {
     color-scheme: dark;
     --primary-background-color: var(--faserf-bg, oklch(0.145 0.016 255));
     --ha-panel-background: var(--faserf-bg, oklch(0.145 0.016 255));
