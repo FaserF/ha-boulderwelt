@@ -148,7 +148,7 @@ def main():
                 .decode("utf-8")
                 .strip()
             )
-        except subprocess.SubprocessError, OSError:
+        except (subprocess.SubprocessError, OSError):
             changelog_md = (
                 "_Changelog could not be generated automatically. See commit history._"
             )
