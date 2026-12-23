@@ -44,7 +44,7 @@ Fetch Boulderwelt full utilization for Homeassistant (`v1.1.4-dev0`)
 - **Type:** `ha-integration`
 - **Repository:** `https://github.com/FaserF/ha-boulderwelt`
 - **HA Domain:** `boulderwelt` (`cloud_polling`)
-- **Detected CLI Flags:** 3 option(s)
+- **Detected CLI Flags:** 18 option(s)
 
 ## 📋 Prerequisites
 
