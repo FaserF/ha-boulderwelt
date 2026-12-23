@@ -6,7 +6,7 @@ from .const import DOMAIN
 from .coordinator import BoulderweltDataUpdateCoordinator
 from .frontend import async_setup_frontend
 
-PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR]
+PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR, Platform.UPDATE]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
