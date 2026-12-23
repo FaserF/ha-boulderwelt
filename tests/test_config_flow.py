@@ -1,11 +1,10 @@
 from unittest.mock import patch
 
+import pytest
 from homeassistant import config_entries, data_entry_flow
 from homeassistant.core import HomeAssistant
 
 from custom_components.boulderwelt.const import DOMAIN
-
-import pytest
 
 
 @pytest.fixture
