@@ -1,0 +1,17 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "highly_occupied": {
+        "default": "mdi:account-alert",
+        "state": {
+          "off": "mdi:account-check"
+        }
+      }
+    },
+    "sensor": {
+      "occupancy": {
+        "default": "mdi:carabiner"
+      }
+    }
+  }
+}
