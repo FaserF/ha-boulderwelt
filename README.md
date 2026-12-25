@@ -1,14 +1,14 @@
 <!-- readme:header-start -->
 <!-- ha-marketplace:exclude-start -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=03a9f4&height=200&section=header&text=Boulderwelt&fontSize=44&fontColor=ffffff&fontAlignY=40&desc=Fetch%20Boulderwelt%20full%20utilization%20for%20Homeassistant&descAlignY=68&descSize=18" alt="Boulderwelt Banner" width="100%">
+  <img src="https://opengraph.githubassets.com/1/FaserF/ha-boulderwelt" alt="Boulderwelt Banner" width="100%">
 </p>
 <!-- ha-marketplace:exclude-end -->
 
 # Boulderwelt
 
 <!-- ha-marketplace:exclude-start -->
-[![CI](https://github.com/FaserF/ha-boulderwelt/actions/workflows/ci.yml/badge.svg)](https://github.com/FaserF/ha-boulderwelt/actions/workflows/ci.yml)
+[![CI](https://img.shields.io/github/actions/workflow/status/FaserF/ha-boulderwelt/ci.yml?label=CI&style=flat-square)](https://github.com/FaserF/ha-boulderwelt/actions/workflows/ci.yml)
 [![Downloads (Current release)](https://img.shields.io/github/downloads/FaserF/ha-boulderwelt/latest/boulderwelt.zip?label=Downloads%20(Current%20release)&style=flat-square)](https://github.com/FaserF/ha-boulderwelt/releases)
 [![GitHub Release](https://img.shields.io/github/v/release/FaserF/ha-boulderwelt?style=flat-square)](https://github.com/FaserF/ha-boulderwelt/releases)
 [![License](https://img.shields.io/github/license/FaserF/ha-boulderwelt.svg?style=flat-square)](LICENSE)
@@ -21,10 +21,7 @@ Fetch Boulderwelt full utilization for Homeassistant
 
 ## 🧭 Quick Links
 
-| | | | |
-| :--- | :--- | :--- | :--- |
-| [📖 Docs](https://faserf.github.io/ha-boulderwelt/) | [✨ Features](#-features) | [📦 Installation](#-installation) | [🐛 Issues](https://github.com/FaserF/ha-boulderwelt/issues) |
-| [🏠 All HA Projects](https://fabiseitz.de/ha) | [🤝 Contributing](#-contributing) | [❤️ Support](#-support-this-project) | [📄 License](#-license) |
+[📖 Docs](https://faserf.github.io/ha-boulderwelt/) · [✨ Features](#-features) · [📦 Installation](#-installation) · [🐛 Issues](https://github.com/FaserF/ha-boulderwelt/issues) · [🏠 All HA Projects](https://fabiseitz.de/ha) · [🤝 Contributing](#-contributing) · [❤️ Support](#-support-this-project) · [📄 License](#-license)
 <!-- readme:header-end -->
 
 <!-- readme:docs-start -->
