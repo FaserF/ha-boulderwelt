@@ -5,12 +5,14 @@ from homeassistant.core import HomeAssistant
 from .const import DOMAIN
 from .coordinator import BoulderweltDataUpdateCoordinator
 from .frontend import async_setup_frontend
+from .pii_migration import async_sanitize_entry_and_registry
 
 PLATFORMS = [Platform.SENSOR, Platform.BINARY_SENSOR, Platform.UPDATE]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Set up Boulderwelt from a config entry."""
+    await async_sanitize_entry_and_registry(hass, entry, "Boulderwelt")
     boulder_hall = entry.data["boulder_hall"]
     # Scan interval can be updated via options flow, fallback to entry data or default 5
     scan_interval = entry.options.get(
