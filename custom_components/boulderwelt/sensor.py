@@ -16,7 +16,7 @@ async def async_setup_entry(hass: Any, entry: Any, async_add_entities: Any) -> N
     boulder_hall = entry.data["boulder_hall"]
 
     async_add_entities(
-        [BoulderweltSensor(coordinator, boulder_hall, entry.entry_id)], True
+        [BoulderweltSensor(coordinator, boulder_hall, entry.entry_id)]
     )
 
 

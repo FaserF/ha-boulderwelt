@@ -7,6 +7,13 @@ from homeassistant.helpers.update_coordinator import (
     DataUpdateCoordinator,
     UpdateFailed,
 )
+
+try:
+    from homeassistant.helpers.update_coordinator import (  # type: ignore[attr-defined]
+        UpdateFailedUnreachable,
+    )
+except ImportError:
+    UpdateFailedUnreachable = UpdateFailed  # type: ignore[misc, assignment]
 from homeassistant.util import dt as dt_util
 
 from .const import BOULDER_HALL_URLS, DOMAIN
@@ -54,7 +61,7 @@ class BoulderweltDataUpdateCoordinator(DataUpdateCoordinator):
                 "Accept": "application/json",
             }
 
-            timeout = aiohttp.ClientTimeout(total=25)
+            timeout = aiohttp.ClientTimeout(total=12)
             last_err: TimeoutError | None = None
             for attempt in range(2):
                 try:
@@ -106,12 +113,12 @@ class BoulderweltDataUpdateCoordinator(DataUpdateCoordinator):
             raise
         except TimeoutError as err:
             _LOGGER.error("Timeout fetching data for %s: %s", self.boulder_hall, err)
-            raise UpdateFailed(f"Timeout communicating with API: {err}") from err
+            raise UpdateFailedUnreachable(f"Timeout communicating with API: {err}") from err
         except aiohttp.ClientError as err:
             _LOGGER.error(
                 "Client error fetching data for %s: %s", self.boulder_hall, err
             )
-            raise UpdateFailed(f"Error communicating with API: {err}") from err
+            raise UpdateFailedUnreachable(f"Error communicating with API: {err}") from err
         except Exception as err:
             _LOGGER.error("Error fetching data for %s: %s", self.boulder_hall, err)
-            raise UpdateFailed(f"Error communicating with API: {err}") from err
+            raise UpdateFailedUnreachable(f"Error communicating with API: {err}") from err

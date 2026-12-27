@@ -8,6 +8,10 @@
         "data": {
           "boulder_hall": "Boulder Hall",
           "scan_interval": "Update Interval (minutes)"
+        },
+        "data_description": {
+          "boulder_hall": "Select the Boulderwelt location to monitor occupancy for.",
+          "scan_interval": "How often occupancy data is fetched, in minutes."
         }
       },
       "privacy": {
@@ -17,6 +21,11 @@
           "privacy_accepted": "I understand and accept this data processing",
           "sentinel_issues_opt_in": "Optional: Share redacted error & diagnostic reports via HA Sentinel",
           "sentinel_analytics_opt_in": "Optional: Share anonymous usage counters via HA Sentinel"
+        },
+        "data_description": {
+          "privacy_accepted": "Confirm that you understand how this integration processes data locally and with the configured upstream service.",
+          "sentinel_issues_opt_in": "Optional: send redacted diagnostics and error reports to HA Sentinel to help detect bugs early.",
+          "sentinel_analytics_opt_in": "Optional: send anonymous, aggregated usage counters to HA Sentinel (no personal data)."
         }
       },
       "reconfigure": {
@@ -63,8 +72,14 @@
             "description": "Optional GitHub API token for higher rate limits (5,000 req/h). If HA Sentinel is installed and connected to GitHub, it is used automatically.",
             "data": {
               "github_token": "GitHub Personal Access Token (optional override)"
+            },
+            "data_description": {
+              "github_token": "Optional GitHub token to raise API rate limits for integration self-update checks."
             }
           }
+        },
+        "data_description": {
+          "scan_interval": "How often occupancy data is fetched, in minutes."
         }
       }
     }
