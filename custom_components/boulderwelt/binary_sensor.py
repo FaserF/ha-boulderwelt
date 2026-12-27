@@ -19,7 +19,6 @@ async def async_setup_entry(hass: Any, entry: Any, async_add_entities: Any) -> N
 
     async_add_entities(
         [BoulderweltHighOccupancySensor(coordinator, boulder_hall, entry.entry_id)],
-        True,
     )
 
 
